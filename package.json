@@ -1,0 +1,36 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "description": "Markdown to PDF: standalone converter and HTTP service with zero dependencies",
+  "type": "module",
+  "bin": {
+    "md2pdf": "bin/md2pdf.mjs"
+  },
+  "exports": {
+    ".": "./src/convert.mjs",
+    "./server": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node bin/md2pdf.mjs --serve",
+    "pdf": "node bin/md2pdf.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "markdown",
+    "pdf",
+    "cyrillic",
+    "zero-dependency",
+    "service"
+  ],
+  "license": "MIT"
+}

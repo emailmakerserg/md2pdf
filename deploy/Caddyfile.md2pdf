@@ -1,0 +1,24 @@
+# Snippet for /etc/caddy/Caddyfile (Caddy 2.x).
+# Append after existing sites; leaves the rest of your configuration untouched.
+#
+# Requires an A record: md.example.com -> <your-server-ip>; Caddy issues the TLS cert automatically.
+# Validate and reload:
+#   caddy validate --config /etc/caddy/Caddyfile
+#   systemctl reload caddy
+
+md.example.com {
+	import security
+
+	# Uptime check responds before proxying.
+	respond /healthz "ok" 200
+
+	# The service listens on localhost only; Caddy handles external traffic.
+	reverse_proxy 127.0.0.1:8080 {
+		header_up X-Real-IP {remote_host}
+	}
+
+	# Keep the web UI fresh after updates;
+	# API and PDF endpoints set their own Cache-Control headers.
+	@page path /
+	header @page Cache-Control "no-cache"
+}

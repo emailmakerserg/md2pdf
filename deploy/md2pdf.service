@@ -1,0 +1,25 @@
+[Unit]
+Description=md2pdf — Markdown to PDF service
+Documentation=file:///opt/md2pdf/app/README.md
+After=network.target
+
+[Service]
+Type=simple
+User=md2pdf
+Group=md2pdf
+WorkingDirectory=/opt/md2pdf/app
+ExecStart=/usr/bin/node bin/md2pdf.mjs --serve
+EnvironmentFile=/etc/md2pdf.env
+StateDirectory=md2pdf
+Restart=always
+RestartSec=2
+
+# The service only needs write access to its own state directory.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/md2pdf
+
+[Install]
+WantedBy=multi-user.target
