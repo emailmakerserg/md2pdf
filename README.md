@@ -297,3 +297,6 @@ docker run -d --name md2pdf -p 8080:8080 -e HOST=0.0.0.0 \
 ## License
 
 Code: MIT (`LICENSE`). Bundled fonts: SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
+The fonts (PT Sans, PT Mono, Noto Sans, Noto Sans Symbols, Noto Sans Symbols 2) are
+redistributed with this project and embedded, in subset form, into the PDFs it produces.
+The license allows embedding and redistribution; the fonts may not be sold on their own.

@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 md2pdf contributors
+Copyright (c) 2026 SergAfas
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The bundled font files in assets/fonts (PT Sans, PT Mono, Noto Sans,
-Noto Sans Symbols, Noto Sans Symbols 2) are licensed under the SIL Open Font
-License, Version 1.1 — see assets/fonts/OFL.txt. They are redistributed with
-this project and embedded, in subset form, into the PDFs it produces. The
-license allows embedding and redistribution; the fonts may not be sold on
-their own.
